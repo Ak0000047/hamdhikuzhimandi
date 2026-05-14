@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hamdhi Kuzhimanthi | Authentic Arabian Mandi — Cheruthuruthi</title>
+    <meta name="description"
+        content="Savor rich flavors, tender Alfaham, and perfectly spiced Kuzhimandi at Hamdhi Kuzhimanthi, Cheruthuruthi. Loved by 600+ happy customers.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cinzel:wght@400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Smoke / Particle Canvas -->
+    <canvas id="smoke-canvas"></canvas>
+
+    <!-- Scroll Progress -->
+    <div id="scroll-progress"></div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-ring"></div>
+    <div class="cursor-dot"></div>
+
+    <!-- ====== HEADER ====== -->
+    <header class="site-header" id="site-header">
+        <div class="header-inner">
+            <a href="#home" class="logo-wrap">
+                <img src="logo.png" alt="Hamdhi Kuzhimanthi Logo" class="site-logo">
+            </a>
+
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link"><span>Home</span></a></li>
+                    <li><a href="#about" class="nav-link"><span>Our Story</span></a></li>
+                    <li><a href="#menu" class="nav-link"><span>Menu</span></a></li>
+                    <li><a href="#gallery" class="nav-link"><span>Gallery</span></a></li>
+                    <li><a href="#contact" class="nav-link"><span>Visit Us</span></a></li>
+                </ul>
+            </nav>
+
+            <a href="tel:09747017777" class="header-cta">
+                <i class="fas fa-phone-alt"></i>
+                <span>Reserve</span>
+            </a>
+
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="mobile-overlay" id="mobile-overlay">
+        <button class="mobile-close" id="mobile-close"><i class="fas fa-times"></i></button>
+        <nav class="mobile-nav">
+            <a href="#home">Home</a>
+            <a href="#about">Our Story</a>
+            <a href="#menu">Menu</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Visit Us</a>
+        </nav>
+        <a href="tel:09747017777" class="mobile-call-btn">
+            <i class="fas fa-phone-alt"></i> Call Now — 097470 17777
+        </a>
+        <div class="mobile-overlay-deco"></div>
+    </div>
+
+    <!-- ====== HERO ====== -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <img src="hero_mandi_authentic_1777785434198.png" alt="" class="hero-img" id="hero-img">
+            <div class="hero-overlay"></div>
+            <div class="hero-vignette"></div>
+        </div>
+
+        <!-- Floating Orbs -->
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+
+        <div class="hero-content">
+
+
+            <h1 class="hero-title">
+                <span class="hero-line-1">Authentic</span>
+                <span class="hero-line-2">Arabian Mandi</span>
+                <span class="hero-line-3">Experience</span>
+            </h1>
+
+            <p class="hero-tagline">
+                Slow-cooked perfection. Rich spices. The taste of tradition —<br>
+                brought to the heart of Cheruthuruthi.
+            </p>
+
+            <div class="hero-arabic">بسم الله</div>
+
+            <div class="hero-actions">
+                <a href="tel:09747017777" class="btn-royal">
+                    <span class="btn-inner">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>Call to Order</span>
+                    </span>
+                    <div class="btn-glow"></div>
+                </a>
+                <a href="#menu" class="btn-ghost">
+                    <span>Explore Menu</span>
+                    <i class="fas fa-arrow-down"></i>
+                </a>
+            </div>
+        </div>
+
+
+        <!-- Diagonal separator -->
+        <div class="hero-cut"></div>
+    </section>
+
+    <!-- ====== MARQUEE STRIP ====== -->
+    <div class="marquee-strip">
+        <div class="marquee-track">
+            <span>Chicken Mandi</span><span class="sep">✦</span>
+            <span>Alfaham Mandi</span><span class="sep">✦</span>
+            <span>Mutton Mandi</span><span class="sep">✦</span>
+            <span>Beef Mandi</span><span class="sep">✦</span>
+            <span>Shawarma</span><span class="sep">✦</span>
+            <span>Biriyani</span><span class="sep">✦</span>
+            <span>Cheruthuruthi's Finest</span><span class="sep">✦</span>
+            <span>Chicken Mandi</span><span class="sep">✦</span>
+            <span>Alfaham Mandi</span><span class="sep">✦</span>
+            <span>Mutton Mandi</span><span class="sep">✦</span>
+            <span>Beef Mandi</span><span class="sep">✦</span>
+            <span>Shawarma</span><span class="sep">✦</span>
+            <span>Biriyani</span><span class="sep">✦</span>
+            <span>Cheruthuruthi's Finest</span><span class="sep">✦</span>
+        </div>
+    </div>
+
+    <!-- ====== ABOUT ====== -->
+    <section class="about-section" id="about">
+        <div class="about-grid">
+            <div class="about-imagery">
+                <div class="about-frame">
+                    <img src="restaurant_ambiance_warm_1777785471596.png" alt="Hamdhi Interior"
+                        class="about-img-main reveal">
+                    <div class="about-img-accent reveal-delay">
+                        <img src="juicy_alfaham_chicken_1777785450152.png" alt="Alfaham">
+                    </div>
+                    <div class="about-stat-badge">
+                        <span class="stat-num">600<sup>+</sup></span>
+                        <span class="stat-label">Happy Diners</span>
+                    </div>
+                </div>
+                <div class="about-ornament">
+                    <svg viewBox="0 0 200 200" fill="none">
+                        <circle cx="100" cy="100" r="95" stroke="#C9A84C" stroke-width="0.5" stroke-dasharray="4 6" />
+                        <circle cx="100" cy="100" r="70" stroke="#C9A84C" stroke-width="0.3" stroke-dasharray="2 8" />
+                    </svg>
+                </div>
+            </div>
+
+            <div class="about-text reveal">
+                <div class="section-label">— Our Heritage</div>
+                <h2 class="section-title">
+                    A Taste of<br>
+                    <em>Tradition</em>, Served Fresh
+                </h2>
+                <div class="text-divider"></div>
+                <p>At Hamdhi Kuzhimanthi, we bring the authentic taste of Arabian mandi right to your table. Known for
+                    our perfectly cooked rice, juicy Alfaham chicken, and rich flavors — we focus on delivering quality,
+                    comfort, and satisfaction.</p>
+                <p>Whether you're dining with family or grabbing a quick bite, our space offers a warm, welcoming
+                    experience at a price that fits your pocket.</p>
+
+                <div class="about-pillars">
+                    <div class="pillar">
+                        <div class="pillar-icon"><i class="fas fa-fire"></i></div>
+                        <div class="pillar-text">
+                            <strong>Pit-Cooked</strong>
+                            <span>Traditional method</span>
+                        </div>
+                    </div>
+                    <div class="pillar">
+                        <div class="pillar-icon"><i class="fas fa-leaf"></i></div>
+                        <div class="pillar-text">
+                            <strong>Fresh Spices</strong>
+                            <span>Daily sourced</span>
+                        </div>
+                    </div>
+                    <div class="pillar">
+                        <div class="pillar-icon"><i class="fas fa-users"></i></div>
+                        <div class="pillar-text">
+                            <strong>Family First</strong>
+                            <span>Welcoming space</span>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="#menu" class="btn-outline-gold">
+                    Discover Our Menu <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== MENU ====== -->
+    <section class="menu-section" id="menu">
+        <div class="menu-bg-text">MANDI</div>
+
+        <div class="section-header reveal">
+            <div class="section-label light">— Culinary Offerings</div>
+            <h2 class="section-title light">
+                Signature<br><em>Flavors</em>
+            </h2>
+            <p class="section-desc">Authentic Arabian recipes cooked to perfection in traditional pits.</p>
+        </div>
+
+        <div class="tab-nav">
+            <button class="tab-pill active" data-tab="mandi">
+                <i class="fas fa-drumstick-bite"></i>
+                <span>Mandi Collection</span>
+            </button>
+            <button class="tab-pill" data-tab="biriyani">
+                <i class="fas fa-bowl-rice"></i>
+                <span>Biriyani & More</span>
+            </button>
+            <button class="tab-pill" data-tab="shawarma">
+                <i class="fas fa-utensils"></i>
+                <span>Shawarma & Grills</span>
+            </button>
+        </div>
+
+        <!-- MANDI TAB -->
+        <div class="tab-pane active" id="tab-mandi">
+            <div class="menu-cards-grid">
+
+                <div class="menu-card reveal" data-category="Signature">
+                    <div class="card-crown">
+                        <span class="crown-icon">👑</span>
+                        <span class="crown-label">Most Popular</span>
+                    </div>
+                    <div class="card-head">
+                        <h3>Chicken Mandi</h3>
+                        <div class="card-icon"><i class="fas fa-drumstick-bite"></i></div>
+                    </div>
+                    <table class="price-grid">
+                        <thead>
+                            <tr>
+                                <th>Portion</th>
+                                <th>With Rice</th>
+                                <th>Meat Only</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Full</td>
+                                <td class="p-gold">₹680</td>
+                                <td class="p-dim">₹440</td>
+                            </tr>
+                            <tr>
+                                <td>¾</td>
+                                <td class="p-gold">₹540</td>
+                                <td class="p-dim">₹340</td>
+                            </tr>
+                            <tr>
+                                <td>Half</td>
+                                <td class="p-gold">₹360</td>
+                                <td class="p-dim">₹240</td>
+                            </tr>
+                            <tr>
+                                <td>Quarter</td>
+                                <td class="p-gold">₹180</td>
+                                <td class="p-dim">₹120</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="menu-card reveal">
+                    <div class="card-head">
+                        <h3>Alfaham Mandi</h3>
+                        <div class="card-icon fire"><i class="fas fa-fire"></i></div>
+                    </div>
+                    <table class="price-grid">
+                        <thead>
+                            <tr>
+                                <th>Portion</th>
+                                <th>With Rice</th>
+                                <th>Meat Only</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Full</td>
+                                <td class="p-gold">₹780</td>
+                                <td class="p-dim">₹520</td>
+                            </tr>
+                            <tr>
+                                <td>¾</td>
+                                <td class="p-gold">₹600</td>
+                                <td class="p-dim">₹420</td>
+                            </tr>
+                            <tr>
+                                <td>Half</td>
+                                <td class="p-gold">₹400</td>
+                                <td class="p-dim">₹300</td>
+                            </tr>
+                            <tr>
+                                <td>Quarter</td>
+                                <td class="p-gold">₹220</td>
+                                <td class="p-dim">₹160</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="menu-card reveal">
+                    <div class="card-head">
+                        <h3>Mutton Mandi</h3>
+                        <div class="card-icon"><i class="fas fa-star"></i></div>
+                    </div>
+                    <table class="price-grid">
+                        <thead>
+                            <tr>
+                                <th>Portion</th>
+                                <th>With Rice</th>
+                                <th>Meat Only</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Full</td>
+                                <td class="p-gold">₹1,450</td>
+                                <td class="p-dim">₹1,200</td>
+                            </tr>
+                            <tr>
+                                <td>¾</td>
+                                <td class="p-gold">₹1,150</td>
+                                <td class="p-dim">₹900</td>
+                            </tr>
+                            <tr>
+                                <td>Half</td>
+                                <td class="p-gold">₹780</td>
+                                <td class="p-dim">₹600</td>
+                            </tr>
+                            <tr>
+                                <td>Quarter</td>
+                                <td class="p-gold">₹390</td>
+                                <td class="p-dim">₹300</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="menu-card reveal">
+                    <div class="card-head">
+                        <h3>Beef Mandi</h3>
+                        <div class="card-icon"><i class="fas fa-award"></i></div>
+                    </div>
+                    <table class="price-grid">
+                        <thead>
+                            <tr>
+                                <th>Portion</th>
+                                <th>With Rice</th>
+                                <th>Meat Only</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Full</td>
+                                <td class="p-gold">₹880</td>
+                                <td class="p-dim">₹680</td>
+                            </tr>
+                            <tr>
+                                <td>¾</td>
+                                <td class="p-gold">₹680</td>
+                                <td class="p-dim">₹520</td>
+                            </tr>
+                            <tr>
+                                <td>Half</td>
+                                <td class="p-gold">₹480</td>
+                                <td class="p-dim">₹340</td>
+                            </tr>
+                            <tr>
+                                <td>Quarter</td>
+                                <td class="p-gold">₹260</td>
+                                <td class="p-dim">₹180</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="menu-card reveal">
+                    <div class="card-head">
+                        <h3>Variety Alfaham</h3>
+                        <div class="card-icon"><i class="fas fa-layer-group"></i></div>
+                    </div>
+                    <table class="price-grid">
+                        <thead>
+                            <tr>
+                                <th>Portion</th>
+                                <th>With Rice</th>
+                                <th>Meat Only</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Full</td>
+                                <td class="p-gold">₹840</td>
+                                <td class="p-dim">₹560</td>
+                            </tr>
+                            <tr>
+                                <td>¾</td>
+                                <td class="p-gold">₹660</td>
+                                <td class="p-dim">₹460</td>
+                            </tr>
+                            <tr>
+                                <td>Half</td>
+                                <td class="p-gold">₹440</td>
+                                <td class="p-dim">₹340</td>
+                            </tr>
+                            <tr>
+                                <td>Quarter</td>
+                                <td class="p-gold">₹240</td>
+                                <td class="p-dim">₹180</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="menu-card reveal">
+                    <div class="card-head">
+                        <h3>Masala Shawai</h3>
+                        <div class="card-icon"><i class="fas fa-pepper-hot"></i></div>
+                    </div>
+                    <table class="price-grid">
+                        <thead>
+                            <tr>
+                                <th>Portion</th>
+                                <th>With Rice</th>
+                                <th>Meat Only</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Full</td>
+                                <td class="p-gold">₹800</td>
+                                <td class="p-dim">₹540</td>
+                            </tr>
+                            <tr>
+                                <td>¾</td>
+                                <td class="p-gold">₹620</td>
+                                <td class="p-dim">₹430</td>
+                            </tr>
+                            <tr>
+                                <td>Half</td>
+                                <td class="p-gold">₹420</td>
+                                <td class="p-dim">₹320</td>
+                            </tr>
+                            <tr>
+                                <td>Quarter</td>
+                                <td class="p-gold">₹220</td>
+                                <td class="p-dim">₹170</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="menu-card reveal menu-card--wide">
+                    <div class="card-head">
+                        <h3>Mandhi Rice</h3>
+                        <div class="card-icon"><i class="fas fa-bowl-rice"></i></div>
+                    </div>
+                    <div class="rice-row-grid">
+                        <div class="rice-item"><span>Full</span><span class="p-gold">₹420</span></div>
+                        <div class="rice-item"><span>¾ Portion</span><span class="p-gold">₹320</span></div>
+                        <div class="rice-item"><span>Half</span><span class="p-gold">₹220</span></div>
+                        <div class="rice-item"><span>Quarter</span><span class="p-gold">₹120</span></div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- BIRIYANI TAB -->
+        <div class="tab-pane" id="tab-biriyani">
+            <div class="simple-cards-grid">
+                <div class="simple-card reveal">
+                    <div class="sc-icon"><i class="fas fa-bowl-rice"></i></div>
+                    <h3>Traditional Biriyani</h3>
+                    <div class="sc-items">
+                        <div class="sc-row"><span>Mutton Biriyani</span><span class="p-gold">₹350</span></div>
+                        <div class="sc-row"><span>Beef Biriyani</span><span class="p-gold">₹170</span></div>
+                        <div class="sc-row"><span>Chicken Biriyani</span><span class="p-gold">₹160 / ₹120</span></div>
+                        <div class="sc-row"><span>Biriyani Rice</span><span class="p-gold">₹100</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SHAWARMA TAB -->
+        <div class="tab-pane" id="tab-shawarma">
+            <div class="simple-cards-grid">
+                <div class="simple-card reveal">
+                    <div class="sc-icon"><i class="fas fa-utensils"></i></div>
+                    <h3>Shawarma & Grills</h3>
+                    <div class="sc-items">
+                        <div class="sc-row"><span>Shawarma Plate</span><span class="p-gold">Ask at Counter</span></div>
+                        <div class="sc-row"><span>Shawarma Roll</span><span class="p-gold">Ask at Counter</span></div>
+                    </div>
+                    <p class="sc-note">Available in authentic Arabian flavors. Ask our staff for today's specials.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-disclaimer">
+            <i class="fas fa-info-circle"></i>
+            Prices may vary. Please confirm at the time of ordering.
+        </div>
+    </section>
+
+    <!-- ====== WHY US ====== -->
+    <section class="features-section">
+        <div class="features-inner">
+            <div class="section-header reveal">
+                <div class="section-label">— The Hamdhi Promise</div>
+                <h2 class="section-title">Why Guests <em>Love</em> Us</h2>
+            </div>
+            <div class="features-grid">
+                <div class="feat-card reveal">
+                    <div class="feat-num">01</div>
+                    <div class="feat-icon"><i class="fas fa-award"></i></div>
+                    <h3>Proven Quality</h3>
+                    <p>Rated 4.0 by 600+ customers for consistent taste and quality that never wavers.</p>
+                </div>
+                <div class="feat-card reveal">
+                    <div class="feat-num">02</div>
+                    <div class="feat-icon"><i class="fas fa-fire-burner"></i></div>
+                    <h3>Authentic Method</h3>
+                    <p>Traditional Arabian pit-cooking style that preserves every layer of rich flavor.</p>
+                </div>
+                <div class="feat-card reveal">
+                    <div class="feat-num">03</div>
+                    <div class="feat-icon"><i class="fas fa-wallet"></i></div>
+                    <h3>Affordable Luxury</h3>
+                    <p>Premium taste at budget prices. Exceptional value for every single meal.</p>
+                </div>
+                <div class="feat-card reveal">
+                    <div class="feat-num">04</div>
+                    <div class="feat-icon"><i class="fas fa-heart"></i></div>
+                    <h3>Family Welcoming</h3>
+                    <p>A warm, comfortable dining experience crafted for you and your loved ones.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== TESTIMONIALS ====== -->
+    <section class="reviews-section">
+        <div class="reviews-bg-ornament"></div>
+        <div class="section-header reveal">
+            <div class="section-label light">— Guest Voices</div>
+            <h2 class="section-title light">What Diners <em>Say</em></h2>
+        </div>
+        <div class="reviews-track-wrap">
+            <div class="reviews-track">
+                <div class="review-card">
+                    <div class="review-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"Super taste, good ambiance, budget price. This place is a hidden gem in Cheruthuruthi!"</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">H</div>
+                        <span>Happy Customer</span>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"Good atmosphere, good service, very tasty food. The Alfaham is absolutely out of this world."
+                    </p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">L</div>
+                        <span>Local Guide</span>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p>"Small place but the quality and taste are impressive. Will keep coming back for the Mutton
+                        Mandi!"</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">F</div>
+                        <span>Food Enthusiast</span>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"Best Mandi in the region, bar none. The smoke, the spice, the texture — everything is perfect."
+                    </p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">R</div>
+                        <span>Regular Visitor</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== GALLERY ====== -->
+    <section class="gallery-section" id="gallery">
+        <div class="section-header reveal">
+            <div class="section-label">— Visual Journey</div>
+            <h2 class="section-title">Glimpses of <em>Flavor</em></h2>
+        </div>
+        <div class="gallery-mosaic">
+            <div class="gal-item gal-tall reveal">
+                <img src="hero_mandi_authentic_1777785434198.png" alt="Mandi Platter">
+                <div class="gal-caption">
+                    <h4>Authentic Mandi</h4>
+                    <p>Slow-cooked to perfection</p>
+                </div>
+            </div>
+            <div class="gal-item reveal">
+                <img src="juicy_alfaham_chicken_1777785450152.png" alt="Alfaham">
+                <div class="gal-caption">
+                    <h4>Smoky Alfaham</h4>
+                    <p>Charcoal-grilled marvel</p>
+                </div>
+            </div>
+            <div class="gal-item reveal">
+                <img src="restaurant_ambiance_warm_1777785471596.png" alt="Interior">
+                <div class="gal-caption">
+                    <h4>Warm Ambiance</h4>
+                    <p>Perfect for family dining</p>
+                </div>
+            </div>
+            <div class="gal-item gal-wide reveal">
+                <img src="https://images.unsplash.com/photo-1541529086526-db283c563270?auto=format&fit=crop&w=1200&q=80"
+                    alt="Feast">
+                <div class="gal-caption">
+                    <h4>The Grand Feast</h4>
+                    <p>Loved by Cheruthuruthi</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== CONTACT ====== -->
+    <section class="contact-section" id="contact">
+        <div class="contact-grid">
+            <div class="contact-info reveal">
+                <div class="section-label">— Find Us</div>
+                <h2 class="section-title">Visit <em>Hamdhi</em></h2>
+                <div class="text-divider"></div>
+
+                <div class="info-blocks">
+                    <div class="info-block">
+                        <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div class="info-content">
+                            <strong>Address</strong>
+                            <p>Near Cochin Bridge, Cheruthuruthi,<br>Kerala 679531</p>
+                        </div>
+                    </div>
+                    <div class="info-block">
+                        <div class="info-icon"><i class="fas fa-phone-alt"></i></div>
+                        <div class="info-content">
+                            <strong>Phone</strong>
+                            <a href="tel:09747017777">097470 17777</a>
+                        </div>
+                    </div>
+                    <div class="info-block">
+                        <div class="info-icon"><i class="fas fa-clock"></i></div>
+                        <div class="info-content">
+                            <strong>Open Daily</strong>
+                            <p>11:30 AM onwards</p>
+                        </div>
+                    </div>
+                    <div class="info-block">
+                        <div class="info-icon"><i class="fas fa-concierge-bell"></i></div>
+                        <div class="info-content">
+                            <strong>Services</strong>
+                            <p>Dine-in · Drive-through · No-contact Delivery</p>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="tel:09747017777" class="btn-royal contact-btn">
+                    <span class="btn-inner">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>Call to Reserve</span>
+                    </span>
+                    <div class="btn-glow"></div>
+                </a>
+            </div>
+
+            <div class="map-wrap reveal">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3921.986683838186!2d76.2847!3d10.7356!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTDCsDQ0JzA4LjEiTiA3NsKwMTcnMDUuMCJF!5e0!3m2!1sen!2sin!4v1620000000000!5m2!1sen!2sin"
+                    width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+                </iframe>
+                <div class="map-corner map-tl"></div>
+                <div class="map-corner map-br"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== FOOTER ====== -->
+    <footer class="site-footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <div class="footer-logo-wrap">
+                    <img src="logo.png" alt="Hamdhi Kuzhimanthi" class="footer-logo">
+                </div>
+                <div class="footer-brand-text">
+                    <span class="fb-en">Hamdhi Kuzhimanthi</span>
+                    <span class="fb-ml">ഹംദി കുഴിമന്തി</span>
+                </div>
+            </div>
+
+            <nav class="footer-nav">
+                <a href="#home">Home</a>
+                <a href="#menu">Menu</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+        <div class="footer-bottom">
+            <p>"Best Mandi in Cheruthuruthi"</p>
+            <p class="footer-copy">© 2024 Hamdhi Kuzhimanthi · All Rights Reserved</p>
+        </div>
+        <div class="footer-ornament">HAMDHI</div>
+    </footer>
+
+    <!-- ====== STICKY MOBILE CTA ====== -->
+    <div class="sticky-mobile-bar" id="sticky-mobile">
+        <a href="tel:09747017777" class="smb-btn smb-call">
+            <i class="fas fa-phone-alt"></i>
+            <span>Call</span>
+        </a>
+        <a href="#menu" class="smb-btn smb-menu">
+            <i class="fas fa-utensils"></i>
+            <span>Menu</span>
+        </a>
+        <a href="#contact" class="smb-btn smb-nav">
+            <i class="fas fa-location-arrow"></i>
+            <span>Directions</span>
+        </a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
